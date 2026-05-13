@@ -1,0 +1,13 @@
+{
+  "name": "Care Voice",
+  "description": "A compassionate AI companion for elder care, featuring health monitoring, reminders, and voice-first interaction.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Health Monitoring",
+    "Voice Assistant",
+    "Family Caretaker Integration"
+  ]
+}
